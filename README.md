@@ -66,5 +66,3 @@ Connect with me:
 
 **Kleber Vales**  
 *Java & Spring Software Engineer*
-
-C
