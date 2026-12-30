@@ -67,4 +67,4 @@ Connect with me:
 **Kleber Vales**  
 *Java & Spring Software Engineer*
 
-Cloud | DevO
+Cloud | De
