@@ -65,4 +65,4 @@ Connect with me:
 [GitHub](https://github.com/KleberVales)
 
 **Kleber Vales**  
-*Java & Spring Software Eng
+*Java & Spring Software
