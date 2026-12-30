@@ -67,4 +67,4 @@ Connect with me:
 **Kleber Vales**  
 *Java & Spring Software Engineer*
 
-Cloud | DevOps | Docker | Kubernetes | Git/GitHub | S
+Cloud | DevOps | Docker | Kubernetes | Git/GitHub
