@@ -76,12 +76,4 @@ src/main/java/com/example/blog
 🏆 **OCI AI Foundations Associate | Agentic AI Certified Fundations Associate**  
 🏆 **Scrum Fundamentals Certified (SFC™)**
 
-
-
-
- 
-
-
-
-
-
+© 2023 <a href="https://github.com/KleberVales">Kleber Vales</a>
