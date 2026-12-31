@@ -58,10 +58,4 @@ src/main/java/com/example/blog
 
 ---
 
-## ✉️ Contact
-
-Connect with me:  
-
-[GitHub](https://github.com/KleberVales)
-
-**Kleber Vales**  
+📧 Email: klebervales.dev@gmail.com  
