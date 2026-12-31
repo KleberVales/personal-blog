@@ -65,4 +65,6 @@ src/main/java/com/example/blog
 
 `DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
 
+🎓 **Bachelor's Degree in Computer Science**  
+
 
